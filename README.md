@@ -1,2 +1,2 @@
 # Blogger_download_1
-xxxx
+配布ファイル v1.0
